@@ -23,7 +23,9 @@ A Hebrew servant served six years and went free in the seventh (Exodus 21:2). If
 
 The decision had to be spoken, public, and uncoerced. It was not the law trapping him. It was <b>love refusing a freedom</b> that would separate him from the household he loved.
 
-(connection paragraph to NT <b>Where the New Testament takes it up</b>) Exodus 21:5 is a law about a <b>Hebrew</b> servant who, when release is due, says he loves his master and will not go out free. The New Testament takes up that pattern of willing service, but only after Christ has first served and purchased His people.  In the law, the master does not serve the servant. At the cross and in the upper room, the Lord does. He takes the form of a servant, washes feet, and gives His life (Philippians 2:7; John 13:1–15; Mark 10:45). 
+(connection paragraph to NT <b>Where the New Testament takes it up</b>) The New Testament takes up that pattern of willing service, but only after Christ has first served and purchased His people.  
+
+In the law, the master does not serve the servant. At the cross and in the upper room, the Lord does. He takes the form of a servant, washes feet, and gives His life (Philippians 2:7; John 13:1–15; Mark 10:45). 
 
 The Hebrew servant could go free, yet love made him stay. Christ, the true Servant, first loved and served us to the death. Set free by Him, believers gladly remain His bondservants, because the Master is faithful and the household is better than autonomy.
 
@@ -38,14 +40,14 @@ The servant’s words in Exodus 21:5 reverberate through the New Testament: true
 Because God is faithful and has loved us in Christ, believers gladly call themselves His bondservants.
 
 ----
-<b>Foreshadowing Christ’s Redemptive Work</b>
+<b>Foreshadowing Christ’s Redemptive Work</b>  
 • Time-bound servitude pictures the temporary nature of Israel’s bondage to sin and law (Galatians 3:23–25).
 
 • The seventh-year release anticipates the “acceptable year of the Lord” declared by Jesus (Luke 4:18–19).
 
 • Freedom without payment prefigures salvation “without money and without cost” (Isaiah 55:1; Ephesians 2:8–9).
 
-<b>From Bondage to Freedom in the New Covenant</b>
+<b>From Bondage to Freedom in the New Covenant</b>  
 • John 8:36—“So if the Son sets you free, you will be free indeed.”
 
 • Romans 6:17–18—believers move from slavery to sin to slavery to righteousness.
@@ -54,7 +56,7 @@ Because God is faithful and has loved us in Christ, believers gladly call themse
 
 These verses echo Exodus 21:2: Christ ends the term of bondage and sends His people out free.
 
-<b>The New Testament Call to Voluntary Servanthood</b>
+<b>The New Testament Call to Voluntary Servanthood</b>  
 • Mark 10:45—“For even the Son of Man did not come to be served, but to serve…”
 
 • Philippians 2:5–7—Christ “emptied Himself, taking the form of a servant.”
@@ -63,7 +65,7 @@ These verses echo Exodus 21:2: Christ ends the term of bondage and sends His peo
 
 Once freed, believers willingly become servants of Christ and of one another, mirroring the bond-servant who chose lifelong service out of love (Exodus 21:5–6).
 
-<b>Practical Takeaways</b>
+<b>Practical Takeaways</b>  
 • Value every person: God safeguards dignity in both covenants.
 
 • Rest in Christ’s finished work: freedom is granted, not earned.
@@ -71,3 +73,5 @@ Once freed, believers willingly become servants of Christ and of one another, mi
 • Serve freely: liberation from sin empowers joyful, voluntary service.
 
 • Look ahead: the rhythm of release points to the ultimate Jubilee in Christ’s return (Revelation 21:5).
+
+[Reference: <a href = "https://biblehub.com/q/Exodus_21_2_and_NT_servitude_link.htm" target="_blank" rel="noopener noreferrer">biblehub | How does the concept of servitude in Exodus 21:2 connect to New Testament teachings?</a>]
