@@ -31,45 +31,45 @@ change the draft status from true to false
 
   </p>  
   </td>
-    <td style="border-style: none none double none; border-bottom-width: 3px; border-bottom-color: #000">
-    <p>
+  <td style="border-style: none none double none; border-bottom-width: 3px; border-bottom-color: #000">
+  <p>
 
-    </p>
-    </td>
+  </p>
+  </td>
   </tr>
   <tr>
-    <td style="border-style: none none solid none; border-bottom-width: 1px; border-bottom-color: #000">
-    <p>
+  <td style="border-style: none none solid none; border-bottom-width: 1px; border-bottom-color: #000">
+  <p>
 
-   </p>
-   </td>
-    <td style="border-style: none none solid none; border-bottom-width: 1px; border-bottom-color: #000">
-    <p>
+  </p>
+  </td>
+  <td style="border-style: none none solid none; border-bottom-width: 1px; border-bottom-color: #000">
+  <p>
 
-    </p>
-    </td>
-    <td style="border-style: none none solid none; border-bottom-width: 1px; border-bottom-color: #000">
-    <p>
+  </p>
+  </td>
+  <td style="border-style: none none solid none; border-bottom-width: 1px; border-bottom-color: #000">
+  <p>
 
-    </p>
-    </td>
+  </p>
+  </td>
   </tr>
   <tr>
-    <td style = "border-style: none">
-    <p>
+  <td style="border-style: none none solid none; border-bottom-width: 1px; border-bottom-color: #000">
+  <p>
 
-   </p>
-   </td>
-    <td style = "border-style: none">
-    <p>
+  </p>
+  </td>
+  <td style="border-style: none none solid none; border-bottom-width: 1px; border-bottom-color: #000">
+  <p>
 
-    </p>
-    </td>
-    <td style = "border-style: none">
-    <p>
+  </p>
+  </td>
+  <td style="border-style: none none solid none; border-bottom-width: 1px; border-bottom-color: #000">
+  <p>
 
-    </p>
-    </td>
+  </p>
+  </td>
   </tr>
 </tbody>
 </table>
