@@ -21,34 +21,34 @@ change the draft status from true to false
 </colgroup>
 <tbody VALIGN=TOP>
   <tr>
-  <td style = "border-style: none">
+  <td style="border-style: none none double none; border-bottom-width: 3px; border-bottom-color: #000">
   <p>
 
   </p>
   </td>
-  <td style = "border-style: none">
+  <td style="border-style: none none double none; border-bottom-width: 3px; border-bottom-color: #000">
   <p>
 
   </p>  
   </td>
-    <td style = "border-style: none">
+    <td style="border-style: none none double none; border-bottom-width: 3px; border-bottom-color: #000">
     <p>
 
     </p>
     </td>
   </tr>
   <tr>
-    <td style = "border-style: none">
+    <td style="border-style: none none solid none; border-bottom-width: 1px; border-bottom-color: #000">
     <p>
 
    </p>
    </td>
-    <td style = "border-style: none">
+    <td style="border-style: none none solid none; border-bottom-width: 1px; border-bottom-color: #000">
     <p>
 
     </p>
     </td>
-    <td style = "border-style: none">
+    <td style="border-style: none none solid none; border-bottom-width: 1px; border-bottom-color: #000">
     <p>
 
     </p>
