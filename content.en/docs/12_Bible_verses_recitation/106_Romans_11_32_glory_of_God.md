@@ -1,13 +1,13 @@
 ---
 weight: 106
-title: Romans 11:32
+title: Romans 11:33-36
 authors:
 categories: null
 tags:
 description: 
 draft: false
-date: "2025"
-lastmod: "2025"
+date: "2026-12-31"
+lastmod: "2026-12-31"
 series: null
 toc: true
 ---
